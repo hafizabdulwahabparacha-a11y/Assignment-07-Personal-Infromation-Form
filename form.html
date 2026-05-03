@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form>
+        <!-- Full Name aur Father Name ek hi line mein -->
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+        
+        &nbsp;&nbsp; <!-- Thori si space ke liye -->
+
+        <label for="fatherName">Father Name:</label>
+        <input type="text" id="fatherName" name="fatherName" placeholder="Enter your father's name" required><br><br>
+
+    
+        <label for="email">Email:</label>
+
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="email" id="email" name="email" placeholder="example@email.com" required> 
+
+        &nbsp;&nbsp;&nbsp;
+        <label for="password">Password:</label>
+&nbsp;&nbsp;
+        <input type="password" id="password" name="password" placeholder="Enter a strong password" required><br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="03xx-xxxxxxx" required>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="cnic">CNIC:</label>
+        <input type="text" id="cnic" name="cnic" placeholder="12345-1234567-1" maxlength="15" required><br><br>
+
+        <label for="dob">Date of Birth:</label>
+        &nbsp;&nbsp;
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <!-- Gender Section -->
+        <label>Gender:</label><br><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+        <!-- Skills Section -->
+        <label>Skills:</label><br><br>&nbsp;&nbsp;
+        <input type="checkbox" id="html" name="skills" value="HTML">&nbsp;&nbsp;
+        <label for="html">HTML</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="checkbox" id="css" name="skills" value="CSS">&nbsp;&nbsp;
+        <label for="css">CSS</label><br>&nbsp;&nbsp;
+        <input type="checkbox" id="js" name="skills" value="JavaScript">&nbsp;&nbsp;
+        <label for="js">JavaScript</label>&nbsp;&nbsp;
+        <input type="checkbox" id="react" name="skills" value="React">&nbsp;&nbsp;
+        <label for="react">React</label><br><br>&nbsp;&nbsp;
+
+        <!-- Education Dropdown -->
+        <label for="education">Education:</label>
+        <select id="education" name="education">
+            <option value="" disabled selected>Select your education</option>
+            <option value="matric">Matric</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="bachelor">Bachelor</option>
+            <option value="master">Master</option>
+        </select><br><br>
+
+        <!-- City Dropdown -->
+        <label for="city">City:</label>
+        <select id="city" name="city">
+            <option value="" disabled selected>Select your city</option>
+            <option value="karachi">Karachi</option>
+            <option value="lahore">Lahore</option>
+            <option value="islamabad">Islamabad</option>
+            <option value="peshawar">Peshawar</option>
+            <option value="quetta">Quetta</option>
+        </select><br><br>
+
+        <!-- Upload Section -->
+        <label for="picture">Upload Picture:</label><br>
+        <input type="file" id="picture" name="picture"><br><br>
+
+        <label for="cv">Upload CV:</label><br>
+        <input type="file" id="cv" name="cv"><br><br>
+
+        <!-- Address Section -->
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="30" placeholder="Enter your complete home address" required></textarea><br><br>
+
+        <!-- Agreement Checkbox -->
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the terms and conditions</label><br><br>
+
+        <!-- Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
